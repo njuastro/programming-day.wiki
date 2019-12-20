@@ -11,7 +11,7 @@
 5. Writing Python package and distribution 
 6. Virtual python environment, like: conda, virtualenv, pyenv, env
 7. Command line tools -- **Speaker Fangzheng Shi**
-8. 2D and 3D plot --  **Speaker: Xiaolin Yu**
+8. 2D and 3D plot --  **Speaker: Xiaoling Yu**
 
 
 ## Python package:
