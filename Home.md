@@ -33,6 +33,7 @@
 ## Astronomical softwares and packages
 
 1. [CIGALE](CIGALE_Instruction) -- **Speaker: Xiaotong Guo**
+2. Xspec
 
 ## Small Talks
 1. [Time-domain data analysis]() -- **Speaker: Tong Bao**
