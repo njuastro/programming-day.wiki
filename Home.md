@@ -25,16 +25,16 @@
 
 ## General tools
 
-1. Git and Github **Speaker: Sai Zhai**
+1. Git and Github -- **Speaker: Sai Zhai**
 2. Personal website
 
 
 
 ## Astronomical softwares and packages
 
-1. [CIGALE](CIGALE_Instruction) **Speaker: Xiaotong Guo**
+1. [CIGALE](CIGALE_Instruction) -- **Speaker: Xiaotong Guo**
 
 ## Small Talks
-1. [Time-domain data analysis]() **Speaker: Tong Bao**
+1. [Time-domain data analysis]() -- **Speaker: Tong Bao**
 2. Statistics
 3. Data fitting
