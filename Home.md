@@ -1,5 +1,7 @@
 # Programming-Day schedule
 
+# Python
+
 ## Topics:
 
 1. Error handling: include handling unexpected error, prevent input error, integrating into python error handling system and auto test programming
@@ -18,10 +20,18 @@
 3. Tenserflow and Pytorch
 4. matplotlib
 
+# Besides python:
 
-
-Besides python:
-
+## General tools
 1. Git and Github
 2. Personal website
-3. 
+3.
+
+## Astronomical softwares and packages
+1. [CIGALE]()
+
+## Small Talks
+1. Time-domain data analysis
+2. Statistics
+3. Data fitting
+2
