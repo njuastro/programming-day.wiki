@@ -1,5 +1,6 @@
-# [CIGALE](https://cigale.lam.fr)
-CIGALE是目前被广泛应用的一个SED拟合程序。在这里，我只想介绍一下它的运行过程（怎样拟合一个源的SED？怎样获得它的最佳SED拟合？），和怎样准备SED拟合所用的数据？如果想了解CIGALE的工作原理，建议你看[这篇文章](https://www.aanda.org/articles/aa/pdf/2019/02/aa34156-18.pdf)。
+# 一个星系和AGN的SED拟合程序—CIGALE—的用法
+
+[CIGALE](https://cigale.lam.fr) 是目前被广泛应用的一个SED拟合程序。在这里，我只想介绍一下它的运行过程（怎样拟合一个源的SED？怎样获得它的最佳SED拟合？），和怎样准备SED拟合所用的数据？如果想了解CIGALE的工作原理，建议你看[这篇文章](https://www.aanda.org/articles/aa/pdf/2019/02/aa34156-18.pdf)。
 
 ## Installation
 安装很简单，具体过程[在这里](https://cigale.lam.fr/documentation/)。
