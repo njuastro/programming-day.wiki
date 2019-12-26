@@ -36,19 +36,13 @@
 
 傅里叶变换:
 
-
-$$
-\hat{g}(f) \equiv \int_{-\infty}^{\infty} g(t) e^{-2 \pi i f t} d t
-$$
+![image-20191226111821464](X-ray_timing_analysis/image-20191226111821464.png)
 
 g(t)为每个bin中的cts rate
-$$
-\left.\mathcal{P}_{g} \equiv|\mathcal{F}| g |\right\rceil^{\prime}
-$$
-一般使用离散傅里叶变换:
-$$
-P_{S}(f)=\frac{1}{N}\left|\sum_{n=1}^{N} g_{n} e^{-2 \pi i f_{n}}\right|^{2}
-$$
+
+![image-20191226111829200](X-ray_timing_analysis/image-20191226111829200.png)
+
+一般使用离散傅里叶变换: ![image-20191226111906720](X-ray_timing_analysis/image-20191226111906720.png)
 
 ```python
 from scipy.fftpack import fft,ifft
@@ -74,9 +68,9 @@ Question: How to evaluate the periodicity ???
 
 
 最直接的想法：计算phase-fold light curve与constant lc的差异经典的epoch folding 算法 (Leahy,1983)
-$$
-S=\sum_{j=1}^{n} \frac{\left(R_{j}-R\right)^{2}}{\sigma_{j}^{2}}
-$$
+
+![image-20191226103202207](X-ray_timing_analysis/image-20191226103202207.png)
+
 ![image-20191226103208478](X-ray_timing_analysis/image-20191226103208478.png)
 
 对理想情况，光子数足够多，且源无长期光变，则S服从$χ_{(n-1)}^2$ 很容易，用卡方分布的概率密度函数来定义confidence level
@@ -85,38 +79,25 @@ $$
 
 ### 3. 贝叶斯概率 (GL method) (Gregory & Loredo 1992) 
 
-定义odds ratio 
-$$
-W_{m}(\omega, \phi)=\frac{N !}{n_{1} ! n_{2} ! \ldots n_{m} !}
-$$
+- 定义odds ratio ![image-20191226103418195](X-ray_timing_analysis/image-20191226103418195.png)
 
-
-$n_i$为每个bin中的光子数，N为$\mathbf{sum} (n_i)$。易证， $n_i$ 偏离平均值越远，W越大
+  $n_i$为每个bin中的光子数，N为$\mathbf{sum} (n_i)$。易证， $n_i$ 偏离平均值越远，W越大
 
 ![image-20191226103556411](X-ray_timing_analysis/image-20191226103556411.png)
 
 - 另一种思路的folding: 瑞利统计（$Z_m^2$ ） (Buccheri et al. 1983)
 
-   只看一阶
-$$
-  Z_{1}^{2}=\frac{2}{N}\left\{\left[\sum_{j} \cos \phi\left(t_{j}\right)\right]^{2}+\left[\sum_{j} \sin \phi\left(t_{j}\right)\right]^{2}\right\}
-$$
+   只看一阶![image-20191226103625239](X-ray_timing_analysis/image-20191226103625239.png)
+
   易证， $Z_1^2$服从 $χ^2(2)$
 
 ![image-20191226103655776](X-ray_timing_analysis/image-20191226103655776.png)
 
 - Least-squares fit: Lomb-scargle method (Lomb 1976; Scargle 1982 )
 
-  
-  $$
-  \chi^{2}(f) \equiv \sum_{n}\left(y_{n}-y\left(t_{n} ; f\right)\right)^{2}
-  $$
+![image-20191226103724687](X-ray_timing_analysis/image-20191226103724687.png)
 
-- $$
-  P(f)=\frac{1}{2}\left[\hat{\chi}_{0}^{2}-\hat{\chi}^{2}(f)\right]
-  $$
-
-
+![image-20191226103729498](X-ray_timing_analysis/image-20191226103729498.png)
 
 ​	$y_n$为某个bin处的cts数（或cts-rate, magnitude)，$y(t_n,f)$ 为模型，where $χ_0^2$ is the nonvarying reference model. 
 
@@ -163,7 +144,7 @@ And you can never recover $F_{in}(t)$ !
 
 ### 对于折叠型算法
 
-**限制来源于不同****phase** **bin****的采样时间差异**， 如，对50ks的周期，则20ks的观测只能覆盖其中40%的phase。
+限制来源于不同 **phase  bin**的采样时间差异， 如，对50ks的周期，则20ks的观测只能覆盖其中40%的phase。
 
 
 
