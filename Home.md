@@ -16,6 +16,7 @@
 10. Virtual python environment, like: conda, virtualenv, pyenv, env
 11. Command line tools -- **Speaker Fangzheng Shi**
 12. 2D and 3D plot --  **Speaker: Xiaoling Yu** ,matplotlib, seaborn, mayavi
+13. Writing Document: including incline docstring and sphinx auto-generation
 
 
 ## Python package:
