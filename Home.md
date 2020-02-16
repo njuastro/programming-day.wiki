@@ -1,13 +1,10 @@
-# Programming-Day schedule
+# Programming-Day schedule (Topics)
 
-# Python
+## Python
 
-
-## Topics:
 1. [Cool Python](Cool_Python) --  **Speaker: Jianhang Chen**
-2. Scientific Programming: Numpy & Scipy 
-3. Fits handling: including fits standard, fits read & write, header manipulation, wcs and so on.
-4. Error handling: include handling unexpected error, prevent input error, integrating into python error handling system and  
+2. Scientific Programming: Numpy & Scipy **Speaker: Xin Li**
+3. Error handling: handling unexpected error, prevent input error, integrating into python error handling system and  
 5. Auto test programming: pytest, unit test
 6. Integrated with high-performance language, like C, Fortran and C++
 7. Object-Oriented Programming / Functional Programming
@@ -15,8 +12,8 @@
 9. Writing Python package and distribution 
 10. Virtual python environment, like: conda, virtualenv, pyenv, env
 11. Command line tools -- **Speaker Fangzheng Shi**
-12. 2D and 3D plot --  **Speaker: Xiaoling Yu** ,matplotlib, seaborn, mayavi
-13. Writing Document: including incline docstring and sphinx auto-generation
+12. 2D and 3D plot (matplotlib, seaborn, mayavi) --  **Speaker: Xiaoling Yu** ,
+13. How to write documents: including incline doc-string and sphinx auto-generation
 
 
 ## Python package:
@@ -25,14 +22,14 @@
 2. emcee -- **Speaker: Zongnan Li**
 3. Pandas
 4. Tenserflow and Pytorch
-5. Topcat -- Speaker: Xiaoling Yu
 
 # Besides python:
 
 ## General tools
 
-1. Git and Github -- **Speaker: Sai Zhai**
-2. Personal website
+1. Topcat -- Speaker: **Xiaoling Yu**
+2. Git and Github -- **Speaker: Sai Zhai**
+3. Personal website
 
 
 
